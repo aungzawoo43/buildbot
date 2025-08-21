@@ -1900,12 +1900,10 @@ browserslist@^4.24.0, browserslist@^4.24.2:
     update-browserslist-db "^1.1.1"
 
 "buildbot-data-js@link:../data-module":
-  version "0.0.0"
-  uid ""
+  version "4.0.0"
 
 "buildbot-plugin-support@link:../plugin_support":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
 
 cac@^6.7.14:
   version "6.7.14"
@@ -2685,6 +2683,11 @@ onetime@^6.0.0:
   dependencies:
     mimic-fn "^4.0.0"
 
+p-map@^7.0.3:
+  version "7.0.3"
+  resolved "https://registry.yarnpkg.com/p-map/-/p-map-7.0.3.tgz#7ac210a2d36f81ec28b736134810f7ba4418cdb6"
+  integrity sha512-VkndIv2fIB99swvQoA65bm+fsmt6UNdGeIB0oxBs+WhAhdh08QA04JXpI7rbB9r08/nkbysKoya9rtDERYOYMA==
+
 parent-module@^1.0.0:
   version "1.0.1"
   resolved "https://registry.yarnpkg.com/parent-module/-/parent-module-1.0.1.tgz#691d2709e78c79fae3a156622452d00762caaaa2"
@@ -3365,14 +3368,15 @@ vite-plugin-dts@^4.1.0:
     local-pkg "^0.5.0"
     magic-string "^0.30.11"
 
-vite-plugin-static-copy@~1.0.5:
-  version "1.0.6"
-  resolved "https://registry.yarnpkg.com/vite-plugin-static-copy/-/vite-plugin-static-copy-1.0.6.tgz#ff457c16e8cfa564472aafd1698790ac89d05508"
-  integrity sha512-3uSvsMwDVFZRitqoWHj0t4137Kz7UynnJeq1EZlRW7e25h2068fyIZX4ORCCOAkfp1FklGxJNVJBkBOD+PZIew==
+vite-plugin-static-copy@~2.3.2:
+  version "2.3.2"
+  resolved "https://registry.yarnpkg.com/vite-plugin-static-copy/-/vite-plugin-static-copy-2.3.2.tgz#1b6be634c21541d6363dd72ab7870b1ce14bfa53"
+  integrity sha512-iwrrf+JupY4b9stBttRWzGHzZbeMjAHBhkrn67MNACXJVjEMRpCI10Q3AkxdBkl45IHaTfw/CNVevzQhP7yTwg==
   dependencies:
     chokidar "^3.5.3"
     fast-glob "^3.2.11"
     fs-extra "^11.1.0"
+    p-map "^7.0.3"
     picocolors "^1.0.0"
 
 vite@^5.0.0, vite@~5.4.10:
