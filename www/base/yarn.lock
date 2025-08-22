@@ -1610,16 +1610,16 @@ buffer@^5.5.0, buffer@^5.7.1:
     ieee754 "^1.1.13"
 
 "buildbot-data-js@link:../data-module":
-  version "0.0.0"
-  uid ""
+  version "4.0.0"
 
 "buildbot-plugin-support@link:../plugin_support":
-  version "0.0.0"
-  uid ""
+  version "1.0.0"
 
 "buildbot-ui@link:../ui":
-  version "0.0.0"
-  uid ""
+  version "0.1.0"
+  dependencies:
+    buildbot-data-js "link:../data-module"
+    react-icons "^5.3.0"
 
 builtin-status-codes@^3.0.0:
   version "3.0.0"
@@ -1742,12 +1742,12 @@ chokidar@^4.0.0:
     readdirp "^4.0.1"
 
 cipher-base@^1.0.0, cipher-base@^1.0.1, cipher-base@^1.0.3:
-  version "1.0.4"
-  resolved "https://registry.yarnpkg.com/cipher-base/-/cipher-base-1.0.4.tgz#8760e4ecc272f4c363532f926d874aae2c1397de"
-  integrity sha512-Kkht5ye6ZGmwv40uUDZztayT2ThLQGfnj/T71N/XzeZeo3nf8foyW7zGTsPYkEya3m5f3cAypH+qe7YOrM1U2Q==
+  version "1.0.6"
+  resolved "https://registry.yarnpkg.com/cipher-base/-/cipher-base-1.0.6.tgz#8fe672437d01cd6c4561af5334e0cc50ff1955f7"
+  integrity sha512-3Ek9H3X6pj5TgenXYtNWdaBon1tgYCaebd+XPg0keyjEbEfkD4KkmAxkQ/i1vYvxdcT5nscLBfq9VJRmCBcFSw==
   dependencies:
-    inherits "^2.0.1"
-    safe-buffer "^5.0.1"
+    inherits "^2.0.4"
+    safe-buffer "^5.2.1"
 
 class-utils@^0.3.5:
   version "0.3.6"
